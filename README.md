@@ -84,9 +84,10 @@ I'm a **Machine Learning Engineer at Jocata** in Hyderabad, India, building Gene
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [RAG Series: From Basics to Advanced Part 1: What is RAG?](https://medium.com/@msriarunm)
-- [RAG Frameworks Made Simple: LangChain, LLaMA Index, Haystack, and More](https://medium.com/@msriarunm)
-- [Document Loaders: Feeding Data into RAG](https://medium.com/@msriarunm)
+- [Create Your Dream Wardrobe&lpar;TailorYourVibe&rpar;: AI-Powered Custom Clothing Design](https://medium.com/@msriarunm/create-your-dream-wardrobe-tailoryourvibe-ai-powered-custom-clothing-design-fe0258889494?source=rss-c0134360936a------2)
+- [Document Loaders: Feeding Data into RAG](https://medium.com/@msriarunm/document-loaders-feeding-data-into-rag-91e3ff36ff60?source=rss-c0134360936a------2)
+- [RAG Frameworks Made Simple: LangChain, LLaMA Index, Haystack, and More](https://medium.com/@msriarunm/rag-frameworks-made-simple-langchain-llama-index-haystack-and-more-9772aae5f34e?source=rss-c0134360936a------2)
+- [RAG Series: From Basics to Advanced Part 1: What is RAG?](https://medium.com/@msriarunm/rag-series-from-basics-to-advanced-part-1-what-is-rag-8cb958d3d41b?source=rss-c0134360936a------2)
 <!-- BLOG-POST-LIST:END -->
 
 </details>
