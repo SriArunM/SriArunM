@@ -1,41 +1,117 @@
-![Banner](https://indoanalytica.com/static/images/bannerr.gif)
+<a href="https://sriarunm.github.io"><img src="header.svg" alt="Sriarun Marimuthu, Machine Learning Engineer" width="100%"></a>
 
-<h1 align="center">Hi 👋, I'm Sri Arun</h1>
-<h3 align="center">A passionate ML enthusiast from India</h3>
-
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/926537/screenshots/4502924/python-2.gif">
-- 🔭 I’m currently working on **Video Generation using text prompts**
-
-- 🌱 I’m currently learning **MLOPs,AWS**
-
-- 👯 I’m looking to collaborate on **innovative unique projects related to Gen AI and Computer vision**
-
-- 💬 Ask me about **Machine Learning, Deep Learning, Generative AI**
-
-- 📫 How to reach me **msriarunm@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/sri-arun-235416237" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/sri-arun-235416237" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/22935392" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="22935392" height="30" width="40" /></a>
-<a href="https://kaggle.com/sriarunmarimuthu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="sriarunmarimuthu" height="30" width="40" /></a>
-<a href="https://medium.com/msriarunm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="msriarunm" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/sece_mad063" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="sece_mad063" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/sriarun_m27" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="sriarun_m27" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/sriarun_m27" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sriarun_m27" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://sriarunm.github.io">
+    <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=24&duration=2800&pause=900&color=BE2226&center=true&vCenter=true&width=640&lines=I+build+AI+agents+that+do+real+work;Multi-agent+copilots+for+banking+and+lending;RAG+%C2%B7+MCP+%C2%B7+LLM+infrastructure;Making+LLM+systems+dependable" alt="I build AI agents that do real work" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> <a href="https://hive.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg" alt="hive" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://sriarunm.github.io"><img src="https://img.shields.io/badge/Portfolio-sriarunm.github.io-BE2226?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/sriarun-marimuthu-235416237"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
+  <a href="https://medium.com/@msriarunm"><img src="https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium" alt="Medium"></a>
+  <a href="mailto:marunsrim@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+### 👋 About me
+
+<img align="right" src="coding.gif" alt="Sriarun coding at his desk" width="360">
 
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sriarunm&show_icons=true&locale=en&layout=compact" alt="sriarunm" /></p>
+I'm a **Machine Learning Engineer at Jocata** in Hyderabad, India, building Generative AI products for banking and lending. I enjoy making LLM systems dependable: grounding answers in real data, measuring quality and tracing what went wrong.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sriarunm&show_icons=true&locale=en" alt="sriarunm" /></p>
+- 🤖 **AI agents:** multi-agent copilots that take a loan from lead creation to application submission
+- 🌐 **LLM infrastructure:** one gateway for every team and every model
+- 📄 **RAG and document AI:** turning financial documents into data the copilots can use
+- 🔭 **Currently:** exploring agent evaluation and LLM serving at scale
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/sriarun_m27?theme=light&font=Sansita%20Swashed&ext=contest)
+<br clear="right">
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sriarunm&" alt="sriarunm" /></p>
+### 🛠️ Tech I work with
 
-[![Sri Arun's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=sriarunm&bg_color=d1ffda&color=6d4c9e&line=794c9e&point=3f3e41&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
+  <img src="https://img.shields.io/badge/MCP-555555?style=flat-square" alt="MCP">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM">
+  <img src="https://img.shields.io/badge/LiteLLM-555555?style=flat-square" alt="LiteLLM">
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow">
+  <img src="https://img.shields.io/badge/Weaviate-00B140?style=flat-square" alt="Weaviate">
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickHouse">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+</p>
 
+<details>
+<summary><b>💼 What I build at work</b> (click to open)</summary>
+<br>
+
+**Copilots: one loan, three copilots**
+- **RM Copilot** helps relationship managers take a loan from lead creation to application submission
+- **DIY Copilot** lets customers complete the whole application on their own
+- **UW Copilot** helps underwriters review the submitted applications
+
+**LLM Infrastructure: one gateway for every team and every model**
+- Company LLM gateway for LLM, embedding, reranker and speech models on our own GPU servers
+- Routing, fallbacks, prompt caching, role-based access, team API keys, usage tracking and MLflow tracing
+
+**DIS: Data Ingestion Service**
+- Turns tax returns, GST, bank statements and bureau reports into text, chunks and embeddings for the copilots
+
+</details>
+
+<details>
+<summary><b>🚀 Featured projects</b> (click to open)</summary>
+<br>
+
+| Project | What it does | Tech |
+|---|---|---|
+| [YOLO Blind Assistance](https://github.com/SriArunM/YOLO_Blind_Assistance) | Real-time object detection with distance, spoken aloud for visually impaired people | YOLO, OpenCV, Flask, TTS |
+| [Gluco Vision](https://github.com/SriArunM/Gluco_Vision) | Estimates blood glucose from an iris photo (Smart India Hackathon) | TensorFlow, CNN, React Native |
+| [Pothole Segmentation](https://github.com/SriArunM/PotholeSegmentation) | Finds and marks potholes in images, videos and live camera feeds | YOLO, OpenCV, Streamlit |
+| [Medical RAG](https://github.com/SriArunM/Medical-RAG) | Medical question-answering chatbot using RAG with the BioMistral model | RAG, BioMistral, LLMs |
+| [News Summarization](https://github.com/SriArunM/News_Summarization) | Summarizes news, analyses sentiment and reads it out with text-to-speech | FastAPI, Llama 3.3, Gemma, TTS |
+
+</details>
+
+<details>
+<summary><b>✍️ Latest articles on Medium</b> (click to open)</summary>
+<br>
+
+<!-- BLOG-POST-LIST:START -->
+- [RAG Series: From Basics to Advanced Part 1: What is RAG?](https://medium.com/@msriarunm)
+- [RAG Frameworks Made Simple: LangChain, LLaMA Index, Haystack, and More](https://medium.com/@msriarunm)
+- [Document Loaders: Feeding Data into RAG](https://medium.com/@msriarunm)
+<!-- BLOG-POST-LIST:END -->
+
+</details>
+
+<details>
+<summary><b>📊 Problem solving</b> (click to open)</summary>
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/sriarun_m27?theme=dark&ext=contest">
+  <img src="https://leetcard.jacoblin.cool/sriarun_m27?theme=light&ext=contest" alt="LeetCode stats">
+</picture>
+
+</details>
+
+### 🐍 My contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SriArunM/SriArunM/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/SriArunM/SriArunM/output/snake.svg" alt="Snake eating my contribution graph">
+</picture>
+
+---
+
+<p align="center">
+  See more of my work at <a href="https://sriarunm.github.io"><b>sriarunm.github.io</b></a><br><br>
+  <img src="https://komarev.com/ghpvc/?username=SriArunM&color=BE2226&style=flat-square&label=Profile+views" alt="Profile views">
+</p>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+  <style>
+        .w2 { animation: drift 13s ease-in-out infinite alternate-reverse; }
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-60px); } }
+    .name { font: 700 58px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #FBF3EC; letter-spacing: -1px; }
+    .role { font: 600 22px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F9C9C4; letter-spacing: 3px; }
+    .fade { animation: up 1.2s ease-out both; }
+    .fade2 { animation: up 1.2s .35s ease-out both; }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  </style>
+  <defs>
+    <pattern id="p" width="46" height="46" patternUnits="userSpaceOnUse">
+      <g fill="#9C1219" opacity=".55">
+        <ellipse cx="23" cy="15" rx="4" ry="7"/><ellipse cx="23" cy="31" rx="4" ry="7"/>
+        <ellipse cx="15" cy="23" rx="7" ry="4"/><ellipse cx="31" cy="23" rx="7" ry="4"/>
+      </g>
+    </pattern>
+  </defs>
+  <clipPath id="c"><path d="M0 0 H1200 V172 C 1000 212 800 142 600 172 S 200 212 0 172 Z"/></clipPath>
+  <path class="w2" fill="#8E0A0F" opacity=".45" d="M-60 0 H1380 V182 C 1180 222 980 152 780 186 S 380 222 180 186 S -60 160 -60 186 Z"/>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="230" fill="#BE2226"/>
+    <rect width="1200" height="230" fill="url(#p)"/>
+  </g>
+  <text class="name fade" x="600" y="98" text-anchor="middle">Sriarun Marimuthu</text>
+  <text class="role fade2" x="600" y="138" text-anchor="middle">MACHINE LEARNING ENGINEER</text>
+</svg>
